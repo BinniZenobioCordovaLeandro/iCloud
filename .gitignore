@@ -1,0 +1,12 @@
+# working directories
+input/*
+output/*
+logs/*
+build/*
+
+# all python auto generated files
+*.pyc
+__pycache__/
+.venv
+venv/
+.DS_Store

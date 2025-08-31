@@ -1,0 +1,36 @@
+# Linux specific configuration
+[tool.briefcase.app.drive2icloud.linux]
+requires = []
+icon = "resources/icons/icon"
+# Linux specific settings
+supported_image_types = ["png", "jpg", "jpeg", "heic", "mov", "mp4"]
+
+[tool.briefcase.app.drive2icloud.linux.app]
+# Linux AppImage configuration
+app_name = "Drive2iCloud"
+app_version = "1.0.0"
+app_author = "Your Name"
+app_author_email = "your.email@example.com"
+app_website = "https://example.com"
+app_description = "Tool for migrating Google Photos to iCloud format"
+
+# System integration
+desktop_file = """
+[Desktop Entry]
+Type=Application
+Name=Drive2iCloud
+Comment=Migrate Google Photos to iCloud format
+Exec=drive2icloud
+Icon=drive2icloud
+Terminal=false
+Categories=Utility;Graphics;
+"""
+
+# MIME types for file associations
+mime_types = [
+    "image/png",
+    "image/jpeg",
+    "image/heic",
+    "video/quicktime",
+    "video/mp4"
+]

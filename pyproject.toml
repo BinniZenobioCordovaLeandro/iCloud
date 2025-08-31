@@ -1,0 +1,55 @@
+[build-system]
+requires = ["briefcase"]
+
+[tool.briefcase]
+project_name = "drive2icloud"
+bundle = "com.example.drive2icloud"
+version = "0.0.1"
+url = "https://example.com"
+license.text = "MIT"
+author = "Your Name"
+author_email = "your.email@example.com"
+
+[tool.briefcase.app.drive2icloud]
+formal_name = "drive2icloud"
+description = "Tool for migrating Google Photos to iCloud format"
+icon = "resources/icons/icon"
+sources = ["drive2icloud"]
+requires = [
+    "toga",
+    "tqdm",
+    "pillow",
+]
+
+[tool.briefcase.app.drive2icloud.macOS]
+requires = []
+
+[tool.briefcase.app.drive2icloud.linux]
+requires = []
+
+[tool.briefcase.app.drive2icloud.windows]
+requires = []
+
+[tool.briefcase.app.drive2icloud.iOS]
+requires = []
+
+[tool.briefcase.app.drive2icloud.android]
+requires = []
+
+# Project metadata and scripts
+[project]
+name = "drive2icloud"
+version = "0.0.1"
+description = "Tool for migrating Google Photos to iCloud format"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+dependencies = [
+    "toga",
+    "tqdm",
+    "pillow",
+]
+
+[project.scripts]
+drive2icloud = "drive2icloud.__main__:main"
+drive2icloud-demo = "theme_demo:main"

@@ -1,0 +1,24 @@
+# Windows specific configuration
+[tool.briefcase.app.drive2icloud.windows]
+requires = []
+icon = "resources/icons/icon"
+# Windows specific settings
+supported_image_types = ["png", "jpg", "jpeg", "heic", "mov", "mp4"]
+
+[tool.briefcase.app.drive2icloud.windows.app]
+# Windows installer configuration
+installer_name = "Drive2iCloud"
+installer_version = "1.0.0"
+installer_publisher = "Your Name"
+installer_url = "https://example.com"
+installer_description = "Tool for migrating Google Photos to iCloud format"
+
+# Windows app configuration
+CompanyName = "Your Company"
+FileDescription = "drive2icloud Tool"
+FileVersion = "1.0.0"
+InternalName = "Drive2iCloud"
+LegalCopyright = "Copyright (C) 2025 Your Name"
+OriginalFilename = "Drive2iCloud.exe"
+ProductName = "drive2icloud"
+ProductVersion = "1.0.0"

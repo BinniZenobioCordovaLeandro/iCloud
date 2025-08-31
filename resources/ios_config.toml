@@ -1,0 +1,41 @@
+# iOS specific configuration
+[tool.briefcase.app.drive2icloud.iOS]
+requires = []
+icon = "resources/icons/icon"
+# iOS specific settings
+supported_image_types = ["png", "jpg", "jpeg", "heic", "mov", "mp4"]
+
+[tool.briefcase.app.drive2icloud.iOS.app]
+# iOS app configuration
+app_name = "Drive2iCloud"
+app_version = "1.0.0"
+app_build = 1
+app_author = "Your Name"
+app_author_email = "your.email@example.com"
+
+# iOS bundle configuration
+bundle_identifier = "com.example.drive2icloud"
+bundle_version = "1.0.0"
+bundle_short_version = "1.0.0"
+
+# iOS app metadata
+CFBundleDisplayName = "Drive2iCloud"
+CFBundleName = "Drive2iCloud"
+CFBundleIdentifier = "com.example.drive2icloud"
+CFBundleVersion = "1.0.0"
+CFBundleShortVersionString = "1.0.0"
+CFBundlePackageType = "APPL"
+
+# iOS deployment
+deployment_target = "12.0"
+device_family = ["iPhone", "iPad"]
+
+# App capabilities
+capabilities = [
+    "files.user-selected.read-write"
+]
+
+# Build settings
+code_sign_identity = "iPhone Developer"
+provisioning_profile = "drive2icloud_development"
+team_id = "YOUR_TEAM_ID"
